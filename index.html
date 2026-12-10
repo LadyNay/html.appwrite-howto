@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Appwrite 2.8.0 guides</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="min-h-screen">
+    <div class="md:grid md:grid-cols-[17.5rem_minmax(0,1fr)] min-h-screen">
+      <aside
+        id="sidebar"
+        class="fixed inset-y-0 left-0 z-40 w-[17.5rem] max-w-[85vw] -translate-x-full border-r border-stone-200 bg-white transition-transform md:static md:translate-x-0 md:max-w-none"
+      >
+        <div class="flex h-full flex-col">
+          <div class="border-b border-stone-300 bg-ink px-4 py-4">
+            <a href="#/map" class="block text-sm font-semibold tracking-tight text-paper">Appwrite guides</a>
+            <p class="mt-1 font-mono text-[11px] text-stone-300">appwrite/appwrite:2.8.0</p>
+          </div>
+          <div class="px-3 py-3">
+            <label class="sr-only" for="nav-search">Search lessons</label>
+            <input
+              id="nav-search"
+              type="search"
+              placeholder="Search lessons"
+              class="w-full rounded-md border border-stone-300 bg-paper px-3 py-2 text-sm outline-none focus-visible:ring-2 focus-visible:ring-copper"
+            />
+          </div>
+          <nav id="nav" class="min-h-0 flex-1 overflow-y-auto px-2 pb-6" aria-label="Lessons"></nav>
+        </div>
+      </aside>
+      <div id="backdrop" class="fixed inset-0 z-30 hidden bg-ink/40 md:hidden"></div>
+      <div class="min-w-0">
+        <header class="sticky top-0 z-20 flex items-center gap-3 border-b border-stone-300 bg-white px-4 py-3 shadow-sm">
+          <button
+            id="nav-toggle"
+            type="button"
+            class="rounded-md border border-stone-300 px-3 py-2 text-sm font-medium md:hidden focus-visible:ring-2 focus-visible:ring-copper"
+            aria-expanded="false"
+            aria-controls="sidebar"
+          >
+            Lessons
+          </button>
+          <div class="ml-auto flex items-center gap-1 rounded-lg border border-stone-300 bg-white p-1" role="tablist" aria-label="Language">
+            <button type="button" data-lang="react" class="lang-btn rounded-md px-2.5 py-1.5 text-xs font-medium focus-visible:ring-2 focus-visible:ring-copper">React</button>
+            <button type="button" data-lang="next" class="lang-btn rounded-md px-2.5 py-1.5 text-xs font-medium focus-visible:ring-2 focus-visible:ring-copper">Next.js</button>
+            <button type="button" data-lang="native" class="lang-btn rounded-md px-2.5 py-1.5 text-xs font-medium focus-visible:ring-2 focus-visible:ring-copper">React Native</button>
+          </div>
+        </header>
+        <main id="article" class="mx-auto w-full max-w-3xl px-4 py-8 sm:px-6"></main>
+      </div>
+    </div>
+    <script src="src/guides/setup.js"></script>
+    <script src="src/guides/auth.js"></script>
+    <script src="src/guides/app.js"></script>
+    <script src="src/guides/authz.js"></script>
+    <script src="src/guides/data.js"></script>
+    <script src="src/guides/patterns.js"></script>
+    <script src="src/guides/server.js"></script>
+    <script src="src/guides/integrate.js"></script>
+    <script src="src/guides/examples.js"></script>
+    <script src="src/guides/live.js"></script>
+    <script src="src/guides/systems.js"></script>
+    <script src="src/guides/upgrade.js"></script>
+    <script src="src/guides/files.js"></script>
+    <script src="src/app.js"></script>
+  </body>
+</html>
